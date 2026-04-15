@@ -1,21 +1,16 @@
+import { Link } from 'react-router';
+
 export function Footer() {
   return (
-    <footer id="kontakt" className="bg-gray-900 text-white py-20 relative overflow-hidden">
-      {/* Decorative Background */}
-      <div className="absolute inset-0 opacity-5">
-        <div className="absolute top-0 left-0 w-[400px] h-[400px] bg-[#ff3131] rounded-full blur-3xl"></div>
-        <div className="absolute bottom-0 right-0 w-[400px] h-[400px] bg-[#4B7FA3] rounded-full blur-3xl"></div>
-      </div>
-
-      <div className="relative z-10 max-w-7xl mx-auto px-6 lg:px-12">
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
-          {/* Brand */}
-          <div>
-            <div className="flex items-baseline gap-1 mb-5">
-              <span className="text-4xl text-[#ff3131] tracking-[-0.02em]">new</span>
-              <span className="text-4xl text-[#4B7FA3] tracking-[-0.02em]">-ee</span>
+    <footer className="bg-white border-t border-gray-200">
+      <div className="mx-auto max-w-[1400px] px-8 lg:px-16 py-20">
+        <div className="grid md:grid-cols-5 gap-12 mb-16">
+          <div className="md:col-span-2">
+            <div className="flex items-baseline gap-1 mb-6">
+              <span className="text-4xl text-[#ff3131]">new</span>
+              <span className="text-4xl text-[#4B7FA3]">-ee</span>
             </div>
-            <p className="text-gray-400 italic mb-5 leading-relaxed">
+            <p className="text-lg text-gray-600 mb-6 max-w-sm italic">
               To change lives and build a better working world — for everyone
             </p>
             <p className="text-sm text-gray-500">
@@ -23,87 +18,91 @@ export function Footer() {
             </p>
           </div>
 
-          {/* Navigation */}
           <div>
-            <h3 className="text-sm uppercase tracking-wider mb-5 text-gray-400">
+            <h3 className="text-sm tracking-widest uppercase text-gray-900 mb-6">
               Navigation
             </h3>
             <ul className="space-y-3">
               <li>
-                <a href="#jobs" className="text-gray-300 hover:text-white transition-colors duration-300 relative group">
+                <Link to="/" className="text-gray-600 hover:text-gray-900 transition-colors">
                   Startseite
-                  <span className="absolute bottom-0 left-0 w-0 group-hover:w-full h-[1px] bg-white transition-all duration-300"></span>
-                </a>
+                </Link>
               </li>
               <li>
-                <a href="#jobs" className="text-gray-300 hover:text-white transition-colors duration-300 relative group">
-                  Jobs
-                  <span className="absolute bottom-0 left-0 w-0 group-hover:w-full h-[1px] bg-white transition-all duration-300"></span>
-                </a>
+                <Link to="/jobs" className="text-gray-600 hover:text-gray-900 transition-colors">
+                  Positionen
+                </Link>
               </li>
               <li>
-                <a href="#talente" className="text-gray-300 hover:text-white transition-colors duration-300 relative group">
-                  Für Talente
-                  <span className="absolute bottom-0 left-0 w-0 group-hover:w-full h-[1px] bg-white transition-all duration-300"></span>
-                </a>
+                <Link to="/about" className="text-gray-600 hover:text-gray-900 transition-colors">
+                  Über uns
+                </Link>
               </li>
               <li>
-                <a href="#unternehmen" className="text-gray-300 hover:text-white transition-colors duration-300 relative group">
-                  Für Unternehmen
-                  <span className="absolute bottom-0 left-0 w-0 group-hover:w-full h-[1px] bg-white transition-all duration-300"></span>
-                </a>
+                <Link to="/contact" className="text-gray-600 hover:text-gray-900 transition-colors">
+                  Kontakt
+                </Link>
               </li>
             </ul>
           </div>
 
-          {/* Legal */}
           <div>
-            <h3 className="text-sm uppercase tracking-wider mb-5 text-gray-400">
-              Rechtliches
+            <h3 className="text-sm tracking-widest uppercase text-gray-900 mb-6">
+              Services
             </h3>
             <ul className="space-y-3">
               <li>
-                <a href="#" className="text-gray-300 hover:text-white transition-colors duration-300 relative group">
-                  Impressum
-                  <span className="absolute bottom-0 left-0 w-0 group-hover:w-full h-[1px] bg-white transition-all duration-300"></span>
+                <a href="#" className="text-gray-600 hover:text-gray-900 transition-colors">
+                  Für Talente
                 </a>
               </li>
               <li>
-                <a href="#" className="text-gray-300 hover:text-white transition-colors duration-300 relative group">
-                  Datenschutz
-                  <span className="absolute bottom-0 left-0 w-0 group-hover:w-full h-[1px] bg-white transition-all duration-300"></span>
+                <a href="#" className="text-gray-600 hover:text-gray-900 transition-colors">
+                  Für Unternehmen
+                </a>
+              </li>
+              <li>
+                <a href="#" className="text-gray-600 hover:text-gray-900 transition-colors">
+                  Karriereberatung
                 </a>
               </li>
             </ul>
           </div>
 
-          {/* Contact */}
           <div>
-            <h3 className="text-sm uppercase tracking-wider mb-5 text-gray-400">
+            <h3 className="text-sm tracking-widest uppercase text-gray-900 mb-6">
               Kontakt
             </h3>
-            <ul className="space-y-3">
-              <li className="text-gray-300">
-                München, Deutschland
+            <ul className="space-y-3 text-gray-600">
+              <li>München, Deutschland</li>
+              <li>
+                <a href="mailto:info@new-ee.com" className="hover:text-gray-900 transition-colors">
+                  info@new-ee.com
+                </a>
               </li>
               <li>
-                <a href="mailto:info@new-ee.com" className="text-gray-300 hover:text-white transition-colors duration-300 relative group">
-                  info@new-ee.com
-                  <span className="absolute bottom-0 left-0 w-0 group-hover:w-full h-[1px] bg-white transition-all duration-300"></span>
+                <a href="tel:+4989123456" className="hover:text-gray-900 transition-colors">
+                  +49 89 123 456
                 </a>
               </li>
             </ul>
           </div>
         </div>
 
-        <div className="pt-10 border-t border-gray-800 flex flex-col md:flex-row items-center justify-between gap-4">
-          <p className="text-sm text-gray-500">
+        <div className="pt-8 border-t border-gray-200 flex flex-col md:flex-row justify-between items-center gap-6">
+          <div className="text-sm text-gray-500">
             © {new Date().getFullYear()} New-ee. Alle Rechte vorbehalten.
-          </p>
-          <div className="flex items-center gap-2">
-            <div className="w-2 h-2 rounded-full bg-[#ff3131]"></div>
-            <div className="w-2 h-2 rounded-full bg-[#4B7FA3]"></div>
-            <div className="w-2 h-2 rounded-full bg-gray-600"></div>
+          </div>
+          <div className="flex gap-8 text-sm">
+            <a href="#" className="text-gray-500 hover:text-gray-900 transition-colors">
+              Impressum
+            </a>
+            <a href="#" className="text-gray-500 hover:text-gray-900 transition-colors">
+              Datenschutz
+            </a>
+            <a href="#" className="text-gray-500 hover:text-gray-900 transition-colors">
+              AGB
+            </a>
           </div>
         </div>
       </div>
